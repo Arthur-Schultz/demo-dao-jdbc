@@ -27,4 +27,7 @@ bin/
 .vscode/
 
 ### Mac OS ###
-.DS_Storedb.properties
+.DS_Store
+
+### Database config ###
+db.properties
